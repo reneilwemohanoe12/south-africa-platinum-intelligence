@@ -65,6 +65,12 @@ Recorded export destinations may not represent final consumption markets. The HH
 
 The full geopolitical risk intelligence report is available in this repository as a PDF.
 
+Supporting Excel Workbook
+
+Download the Excel Intelligence Analysis Workbook
+
+The workbook contains the trade data analysis, HHI calculations, destination comparisons, geopolitical risk assessment, and methodology.
+
 ### Skills Demonstrated
 
 - International trade data collection.
